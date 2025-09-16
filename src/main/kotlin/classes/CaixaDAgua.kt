@@ -4,8 +4,9 @@ import org.example.enumeradores.Material
 import java.math.BigDecimal
 
 class CaixaDAgua(// construtor da classe esses dois parenteses
+    //val id : Int,
     val material: Material,
-    val capacidade : Int,
+    val capacidade : Double,
     val cor : String,
     val peso : Double,
     val preco : BigDecimal,
